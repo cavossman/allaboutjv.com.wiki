@@ -1,0 +1,1 @@
+The website is currently a static website built with React as the frontend framework.  Currently in the process of creating an admin application to manage page content - CMS. 
